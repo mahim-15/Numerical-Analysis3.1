@@ -3,7 +3,7 @@
 using namespace std;
 
 double f(double x){
-    return pow(x,3) - x - 2;
+    return pow(x,3) - x - 1;
 }
 
 int main(){
