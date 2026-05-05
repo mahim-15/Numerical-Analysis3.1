@@ -4,7 +4,7 @@ using namespace std;
 
 // Change this function for your ODE
 float f(float x, float y) {
-    return x - y;        // Example: dy/dx = x - y
+    return x - y*y;        // Example: dy/dx = x - y
 }
 
 int main() {
